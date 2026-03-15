@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Mutungo Catholic Parish · community of love</title>
+  <!-- SEO friendly -->
+  <meta name="description" content="Mutungo Catholic Parish, Uganda — a welcoming faith community. Mass times, sacraments, ministries, news and online donations.">
+  <!-- Google Fonts: elegant serif + modern sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:opsz@14..32&display=swap" rel="stylesheet">
+  <!-- Font awesome 6 (free) icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* ===== RESET & VARIABLES ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    :root {
+      --white: #ffffff;
+      --soft-cream: #fefaf5;
+      --gold: #c9a03d;
+      --deep-gold: #a57f2e;
+      --burgundy: #7a1f3b;
+      --deep-blue: #1e3a5f;
+      --light-blue: #e9f0f9;
+      --warm-gray: #f4f2ee;
+      --text-dark: #2e2e2e;
+      --text-soft: #4a4a4a;
+      --border-light: #e0d9d1;
+      --shadow-sm: 0 10px 25px -5px rgba(0,0,0,0.05), 0 8px 10px -6px rgba(0,0,0,0.02);
+      --shadow-hover: 0 20px 30px -10px rgba(106, 47, 63, 0.15);
+      --font-serif: 'DM Serif Display', Georgia, serif;
+      --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--white);
+      color: var(--text-dark);
+      line-height: 1.6;
+    }
+    h1, h2, h3, h4 {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      line-height: 1.2;
+      color: var(--deep-blue);
+    }
+    h2 {
+      font-size: 2.2rem;
+      margin-bottom: 1.5rem;
+      border-left: 6px solid var(--gold);
+      padding-left: 1.2rem;
+    }
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+    section {
+      padding: 5rem 0;
+    }
+    .bg-cream {
+      background-color: var(--soft-cream);
+    }
+    .bg-light-blue {
+      background-color: var(--light-blue);
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.9rem 2rem;
+      border-radius: 40px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      border: 2px solid transparent;
+      font-size: 1rem;
+    }
+    .btn-primary {
+      background-color: var(--burgundy);
+      color: white;
+      box-shadow: 0 4px 12px rgba(122, 31, 59, 0.3);
+    }
+    .btn-primary:hover {
+      background-color: #90254a;
+      transform: scale(1.02);
+    }
+    .btn-outline {
+      background-color: transparent;
+      border: 2px solid var(--burgundy);
+      color: var(--burgundy);
+    }
+    .btn-outline:hover {
+      background-color: var(--burgundy);
+      color: white;
+    }
+    .btn-gold {
+      background-color: var(--gold);
+      color: var(--deep-blue);
+      font-weight: 600;
+    }
+    /* header & navigation */
+    .navbar {
+      background: white;
+      padding: 1rem 0;
+      box-shadow: 0 2px 18px rgba(0,0,0,0.03);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      border-bottom: 1px solid var(--border-light);
+    }
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .logo {
+      font-family: var(--font-serif);
+      font-size: 1.8rem;
+      color: var(--deep-blue);
+      line-height: 1.2;
+    }
+    .logo span {
+      color: var(--burgundy);
+      font-size: 1rem;
+      font-family: var(--font-sans);
+      display: block;
+      letter-spacing: 1px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 1.8rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-soft);
+      font-weight: 500;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 4px;
+    }
+    .nav-links a:hover {
+      border-bottom-color: var(--gold);
+      color: var(--deep-blue);
+    }
+    /* hero */
+    .hero {
+      background: linear-gradient(110deg, rgba(30,58,95,0.9) 0%, rgba(122,31,59,0.7) 100%), url('https://images.unsplash.com/photo-1520881363902-a0ff4e722963?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');
+      background-size: cover;
+      background-position: center 30%;
+      color: white;
+      padding: 7rem 0;
+    }
+    .hero-content {
+      max-width: 720px;
+    }
+    .hero h1 {
+      font-size: 4rem;
+      color: white;
+      margin-bottom: 0.5rem;
+      text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+    .hero p {
+      font-size: 1.5rem;
+      margin-bottom: 2rem;
+      font-weight: 300;
+    }
+    .hero-btns {
+      display: flex;
+      gap: 1.2rem;
+      flex-wrap: wrap;
+    }
+    /* card & grid */
+    .grid-3, .grid-4, .grid-2 {
+      display: grid;
+      gap: 2rem;
+    }
+    .grid-3 { grid-template-columns: repeat(3,1fr); }
+    .grid-4 { grid-template-columns: repeat(4,1fr); }
+    .grid-2 { grid-template-columns: repeat(2,1fr); }
+    .card {
+      background: white;
+      border-radius: 28px;
+      padding: 1.8rem;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.2s;
+      border: 1px solid var(--border-light);
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-hover);
+    }
+    .ministry-icon {
+      font-size: 2.5rem;
+      color: var(--gold);
+      margin-bottom: 0.8rem;
+    }
+    .event-item, .news-item {
+      display: flex;
+      gap: 1.2rem;
+      border-bottom: 1px dashed var(--border-light);
+      padding: 1rem 0;
+    }
+    .event-date {
+      background: var(--burgundy);
+      color: white;
+      border-radius: 20px;
+      min-width: 70px;
+      height: 70px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+    }
+    .day { font-size: 1.8rem; line-height: 1; }
+    .month { font-size: 0.9rem; text-transform: uppercase; }
+    .gallery-preview {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      gap: 0.8rem;
+    }
+    .gallery-preview img {
+      width: 100%;
+      aspect-ratio: 1/1;
+      object-fit: cover;
+      border-radius: 18px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .donate-card {
+      background: var(--deep-blue);
+      border-radius: 40px;
+      padding: 3rem;
+      color: white;
+      text-align: center;
+      background-image: radial-gradient(circle at 80% 20%, #c9a03d20 0%, transparent 50%);
+    }
+    .donate-card h2 {
+      color: white;
+      border-left-color: var(--gold);
+    }
+    .footer {
+      background: var(--deep-blue);
+      color: #ddd;
+      padding: 3rem 0 2rem;
+      border-top: 8px solid var(--gold);
+    }
+    .footer a { color: #fff; text-decoration: none; }
+    .footer a:hover { color: var(--gold); }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 2fr;
+      gap: 2rem;
+    }
+    .social-icons i {
+      font-size: 1.6rem;
+      margin-right: 1rem;
+      color: var(--gold);
+    }
+    /* responsive */
+    @media (max-width: 900px) {
+      .grid-3, .grid-4 { grid-template-columns: repeat(2,1fr); }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .hero h1 { font-size: 3rem; }
+    }
+    @media (max-width: 600px) {
+      .grid-3, .grid-4, .grid-2 { grid-template-columns: 1fr; }
+      .nav-container { flex-direction: column; gap: 0.8rem; }
+      .hero-btns .btn { width: 100%; text-align: center; }
+      .gallery-preview { grid-template-columns: repeat(2,1fr); }
+    }
+    /* small extras */
+    .mass-card {
+      background: white;
+      border-radius: 28px;
+      padding: 2rem;
+      box-shadow: var(--shadow-sm);
+      border-left: 6px solid var(--gold);
+    }
+    .welcome-message {
+      font-size: 1.3rem;
+      background: white;
+      border-radius: 48px 48px 48px 12px;
+      padding: 2.5rem;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border-light);
+    }
+    .priest-name {
+      color: var(--burgundy);
+      font-family: var(--font-serif);
+      font-size: 1.8rem;
+      margin-top: 1rem;
+    }
+    .page-placeholder {
+      background: var(--warm-gray);
+      border-radius: 2rem;
+      padding: 3rem;
+      text-align: center;
+      margin: 2rem 0;
+      border: 2px dashed var(--gold);
+      color: var(--deep-blue);
+    }
+    hr {
+      border: none;
+      border-top: 2px solid var(--border-light);
+      margin: 1rem 0;
+    }
+  </style>
+</head>
+<body>
+  <!-- ======= HEADER / NAVIGATION ======= -->
+  <header>
+    <nav class="navbar">
+      <div class="container nav-container">
+        <div class="logo">
+          Mutungo Catholic Parish
+          <span>Archdiocese of Kampala · Uganda</span>
+        </div>
+        <div class="nav-links">
+          <a href="#">Home</a>
+          <a href="#">About</a>
+          <a href="#">Masses</a>
+          <a href="#">Ministries</a>
+          <a href="#">News</a>
+          <a href="#">Gallery</a>
+          <a href="#">Donate</a>
+          <a href="#">Contact</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-content">
+        <h1>Mutungo Catholic Parish</h1>
+        <p>You are welcome home — a community of faith, hope, and love in the heart of Uganda.</p>
+        <div class="hero-btns">
+          <a href="#" class="btn btn-primary"><i class="fas fa-clock"></i> Mass Times</a>
+          <a href="#" class="btn btn-outline" style="border-color: white; color: white;">Join Our Parish</a>
+          <a href="#" class="btn btn-gold"><i class="fas fa-calendar-alt"></i> Upcoming Events</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. MASS TIMES SECTION -->
+    <section class="bg-cream">
+      <div class="container">
+        <h2>Mass & Confession Times</h2>
+        <div class="grid-3">
+          <div class="mass-card">
+            <i class="fas fa-sun" style="color: var(--gold); font-size: 2rem;"></i>
+            <h3>Sunday Masses</h3>
+            <p>7:00 AM (English) <br> 9:00 AM (Luganda) <br> 11:00 AM (Youth Mass) <br> 6:00 PM (Evening)</p>
+          </div>
+          <div class="mass-card">
+            <i class="fas fa-calendar-week" style="color: var(--gold); font-size: 2rem;"></i>
+            <h3>Weekday Masses</h3>
+            <p>Mon–Fri: 7:30 AM & 12:30 PM<br>Saturday: 8:00 AM only<br>Holy days: see announcements</p>
+          </div>
+          <div class="mass-card">
+            <i class="fas fa-hands-praying" style="color: var(--gold); font-size: 2rem;"></i>
+            <h3>Confession</h3>
+            <p>Saturdays: 4:30 PM – 5:45 PM<br>Or by appointment with any priest.<br>First Fridays: after morning Mass.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. WELCOME MESSAGE FROM PARISH PRIEST -->
+    <section>
+      <div class="container">
+        <div class="welcome-message">
+          <i class="fas fa-quote-left" style="color: var(--gold); font-size: 3rem; opacity: 0.4;"></i>
+          <p style="font-size: 1.5rem;">"Dear brothers and sisters, it is with joy that I welcome you to our parish website. Whether you are a long-time parishioner or just visiting, you are family here. May you feel the warmth of Christ’s love through our community."</p>
+          <div class="priest-name">— Fr. John Mary Ssebunnya</div>
+          <p>Parish Priest, Mutungo Catholic Parish</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. UPCOMING EVENTS + 5. MINISTRIES (combined style) -->
+    <section class="bg-light-blue">
+      <div class="container">
+        <div class="grid-2">
+          <!-- upcoming events -->
+          <div>
+            <h2>Upcoming Events</h2>
+            <div class="event-item">
+              <div class="event-date"><span class="day">15</span><span class="month">May</span></div>
+              <div><strong>Parish Pilgrimage to Namugongo</strong><br>6:00 am – bus leaves from parish</div>
+            </div>
+            <div class="event-item">
+              <div class="event-date"><span class="day">22</span><span class="month">May</span></div>
+              <div><strong>First Holy Communion</strong><br>10:00 am Mass, followed by reception</div>
+            </div>
+            <div class="event-item">
+              <div class="event-date"><span class="day">29</span><span class="month">May</span></div>
+              <div><strong>Feast of Our Lady of Africa</strong><br>Rosary procession & celebration</div>
+            </div>
+            <div class="event-item">
+              <div class="event-date"><span class="day">05</span><span class="month">Jun</span></div>
+              <div><strong>Youth Night & Adoration</strong><br>7:00 pm in the main church</div>
+            </div>
+            <a href="#" class="btn btn-outline" style="margin-top:1rem;">All events →</a>
+          </div>
+          <!-- ministries preview (cards) -->
+          <div>
+            <h2>Our Ministries</h2>
+            <div class="grid-3" style="gap:1rem;">
+              <div class="card" style="text-align:center;"><i class="fas fa-child ministry-icon"></i><h4>Youth</h4><p>Fri 5pm</p></div>
+              <div class="card" style="text-align:center;"><i class="fas fa-music ministry-icon"></i><h4>Choir</h4><p>Wed 7pm</p></div>
+              <div class="card" style="text-align:center;"><i class="fas fa-bible ministry-icon"></i><h4>Catechism</h4><p>Sun 9am</p></div>
+              <div class="card" style="text-align:center;"><i class="fas fa-female ministry-icon"></i><h4>Women</h4><p>Sat 4pm</p></div>
+              <div class="card" style="text-align:center;"><i class="fas fa-male ministry-icon"></i><h4>Men</h4><p>Sat 5pm</p></div>
+              <div class="card" style="text-align:center;"><i class="fas fa-child ministry-icon"></i><h4>Altar Servers</h4><p>Sat 10am</p></div>
+            </div>
+            <a href="#" class="btn btn-outline" style="margin-top:1rem;">All ministries →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. LATEST NEWS + 7. PHOTO GALLERY PREVIEW -->
+    <section>
+      <div class="container">
+        <div class="grid-2">
+          <div>
+            <h2>Latest News</h2>
+            <div class="news-item"><i class="fas fa-newspaper" style="color: var(--burgundy);"></i> <div><strong>New water tank donated</strong> – 2 days ago</div></div>
+            <div class="news-item"><i class="fas fa-newspaper" style="color: var(--burgundy);"></i> <div><strong>Parish harvest day</strong> – next Sunday after Mass</div></div>
+            <div class="news-item"><i class="fas fa-newspaper" style="color: var(--burgundy);"></i> <div><strong>Catechetical Sunday</strong> – register children</div></div>
+            <div class="news-item"><i class="fas fa-newspaper" style="color: var(--burgundy);"></i> <div><strong>Parish office new hours</strong> – 9am–5pm</div></div>
+          </div>
+          <div>
+            <h2>Parish life</h2>
+            <div class="gallery-preview">
+              <img src="https://images.unsplash.com/photo-1562329261-4814f7e73efb?w=300&auto=format" alt="Church choir" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1566577739112-5180d4bf9390?w=300&auto=format" alt="Baptism" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1523825036634-aab202c68d11?w=300&auto=format" alt="Community" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?w=300&auto=format" alt="Youth" loading="lazy">
+            </div>
+            <p style="margin-top:1rem;"><a href="#" class="btn btn-gold">📸 Visit gallery</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. DONATE SECTION -->
+    <section class="bg-cream">
+      <div class="container donate-card">
+        <h2 style="color:white; border-left-color: white;">Support our mission</h2>
+        <p style="font-size:1.3rem; margin-bottom:2rem;">Your gifts help us serve the community, maintain the church, and support those in need.</p>
+        <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+          <a href="#" class="btn btn-primary"><i class="fas fa-hand-holding-heart"></i> Give via Mobile Money</a>
+          <a href="#" class="btn btn-gold"><i class="fas fa-university"></i> Bank Transfer</a>
+        </div>
+        <p style="margin-top:2rem; opacity:0.9;">MTN: *182*8*123456# | Airtel: *185*9*012345#</p>
+      </div>
+    </section>
+
+    <!-- sample placeholder for additional pages (demonstrating page structure) -->
+    <section style="padding: 2rem 0 4rem;">
+      <div class="container">
+        <h2>Other pages (clickable navigation)</h2>
+        <div class="grid-4">
+          <div class="card"><i class="fas fa-church" style="color:var(--gold);"></i> <h3>About</h3>History, clergy & patron (St. Matthias Mulumba)</div>
+          <div class="card"><i class="fas fa-cross"></i> <h3>Sacraments</h3>Baptism, Matrimony, Anointing ...</div>
+          <div class="card"><i class="fas fa-scroll"></i> <h3>Homilies</h3>Weekly reflections from Fr. John</div>
+          <div class="card"><i class="fas fa-file-pdf"></i> <h3>Bulletins</h3>Download PDF weekly parish bulletin</div>
+        </div>
+        <!-- quick contact preview -->
+        <div style="background: var(--light-blue); border-radius: 40px; padding: 2rem; margin-top:2rem;">
+          <h2>Contact & office hours</h2>
+          <p><i class="fas fa-map-pin" style="color:var(--burgundy);"></i> Mutungo Hill, Kampala (next to LC1 hall)</p>
+          <p><i class="fas fa-phone-alt"></i> +256 700 123 456  |  <i class="fas fa-envelope"></i> info@mutungocatholic.ug</p>
+          <p>Office: Mon–Fri 9:00am – 5:00pm, Sat 9:00am – 1:00pm</p>
+          <div style="background:#ccc; height:120px; border-radius:20px; display:flex; align-items:center; justify-content:center; margin:1rem 0; background: #b9c9da;">📍 map placeholder (Google Maps iframe)</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3 style="color: white;">Mutungo Catholic Parish</h3>
+        <p><i class="fas fa-map-marker-alt" style="color:var(--gold);"></i> P.O. Box 123, Kampala, Uganda</p>
+        <p><i class="fas fa-phone-alt"></i> +256 414 123456</p>
+        <p><i class="fas fa-envelope"></i> parish@mutungocatholic.ug</p>
+      </div>
+      <div>
+        <h4 style="color:white;">Quick links</h4>
+        <p><a href="#">Mass schedules</a></p>
+        <p><a href="#">Sacraments</a></p>
+        <p><a href="#">Bulletins</a></p>
+        <p><a href="#">Donate</a></p>
+      </div>
+      <div>
+        <h4 style="color:white;">Clergy</h4>
+        <p>Fr. John Mary Ssebunnya (PP)</p>
+        <p>Fr. Paul Mutyaba (Assist)</p>
+        <p>Fr. Joseph Mukasa (resident)</p>
+      </div>
+      <div>
+        <h4 style="color:white;">Connect</h4>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <p style="margin-top:1rem;">📱 Subscribe to SMS updates</p>
+        <p>© 2025 Mutungo Catholic Parish</p>
+      </div>
+    </div>
+    <!-- small map note -->
+    <div class="container" style="margin-top:2rem; border-top:1px solid #2d5477; padding-top:1rem; font-size:0.9rem;">
+      <i class="fas fa-map-marked-alt"></i> Directions: from Clock Tower, take taxi to Mutungo – we are near the parish primary school.
+    </div>
+  </footer>
+
+  <!-- page structure, reusable components demo: ready for real content -->
+</body>
+</html>
